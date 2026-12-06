@@ -135,7 +135,9 @@ Cada música é posicionada com base em três atributos normalizados em $[0, 1]$
    - **+25 pontos**: mesmo gênero musical
    - **+15 pontos**: mesmo artista
 
-### Representação Gráfica do Grafo (Exemplo de Vizinhança)
+### Representação Gráfica do Grafo (Exemplo Real de Vizinhança)
+
+![Ilustração do Grafo Ponderado — Vizinhança Real de One Kiss](docs/grafo_similaridade.png)
 
 ```mermaid
 graph LR

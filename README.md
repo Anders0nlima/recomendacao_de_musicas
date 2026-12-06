@@ -139,24 +139,24 @@ Cada música é posicionada com base em três atributos normalizados em $[0, 1]$
 
 ```mermaid
 graph LR
-    A["One Kiss - Calvin Harris; Dua Lipa (pop)"]
-    B["Don't Start Now - Dua Lipa (pop)"]
+    A["One Kiss (with Dua Lipa) - Calvin Harris; Dua Lipa (pop)"]
+    B["No Lie - Sean Paul; Dua Lipa (pop)"]
     C["Levitating - Dua Lipa (pop)"]
-    D["Physical - Dua Lipa (pop)"]
-    E["THATS WHAT I WANT - Lil Nas X (pop)"]
-    F["Cold Heart - Elton John; Dua Lipa (rock)"]
+    D["Levitating (feat. DaBaby) - Dua Lipa; DaBaby (pop)"]
+    E["Bad Habits - Ed Sheeran (pop)"]
+    F["THATS WHAT I WANT - Lil Nas X (pop)"]
 
-    A ---|"Peso: 95.8 (mesmo artista + gênero + áudio)"| B
-    A ---|"Peso: 92.4 (mesmo artista + gênero + áudio)"| C
-    A ---|"Peso: 90.1 (mesmo artista + gênero + áudio)"| D
-    A ---|"Peso: 80.9 (mesmo gênero + áudio próximo)"| E
-    A ---|"Peso: 71.2 (mesmo artista em outro gênero)"| F
+    A ---|"Peso: 92.66 (mesmo artista + gênero + áudio)"| B
+    A ---|"Peso: 84.89 (mesmo artista + gênero + áudio)"| C
+    A ---|"Peso: 84.87 (mesmo artista + gênero + áudio)"| D
+    A ---|"Peso: 81.33 (mesmo gênero + áudio próximo)"| E
+    A ---|"Peso: 80.93 (mesmo gênero + áudio próximo)"| F
 ```
 
 ### Estrutura Interna na Lista de Adjacência
 
 ```text
-_adjacencias[id_musica] ──▶ [ Aresta(destino_1, peso=95.8), Aresta(destino_2, peso=92.4), ..., Top-10 ]
+_adjacencias["7ef4DlsgrMEH11cDZd32M6"] ──▶ [ Aresta(No Lie, peso=92.66), Aresta(Levitating, peso=84.89), ..., Top-10 ]
 ```
 
 | Métrica do Grafo (`musicas_1000.csv`) | Valor |

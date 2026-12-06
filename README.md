@@ -155,12 +155,6 @@ graph LR
     A ---|"Peso: 80.93 (mesmo gênero + áudio próximo)"| F
 ```
 
-### Estrutura Interna na Lista de Adjacência
-
-```text
-_adjacencias["7ef4DlsgrMEH11cDZd32M6"] ──▶ [ Aresta(No Lie, peso=92.66), Aresta(Levitating, peso=84.89), ..., Top-10 ]
-```
-
 | Métrica do Grafo (`musicas_1000.csv`) | Valor |
 | :--- | :---: |
 | Total de vértices | `1000` |

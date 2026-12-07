@@ -122,6 +122,8 @@ Conectamos cada música apenas às suas **Top-10 vizinhas mais semelhantes** (gr
 - **Matriz de Adjacência:** exigiria $1.000 \times 1.000 = 1.000.000$ de células ($O(V^2)$), com **99% vazias**.
 - **Lista de Adjacência:** armazena apenas $1.000 \times 10 = 10.000$ arestas ($O(V + E)$), economizando memória e acelerando a consulta de vizinhos.
 
+![Esquema de Lista de Adjacência na memória e Grafo Direcionado](docs/lista_adjacencia.png)
+
 ### Matemática da Afinidade (Peso de `0` a `100`)
 
 Cada música é posicionada com base em três atributos normalizados em $[0, 1]$: **`energia` ($E$)**, **`dancabilidade` ($D$)** e **`valencia` ($V$)**.
